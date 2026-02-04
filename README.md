@@ -46,6 +46,10 @@ Supported browsers: `chrome`, `firefox`, `edge`.
 - The sample test opens a local HTML page from `src/test/resources`, so it runs without any external site.
 - If IntelliJ shows unresolved imports, reload Maven projects and ensure the Project SDK is set to JDK 17+.
 
+## CI
+
+GitHub Actions workflow: `.github/workflows/ci.yml` (runs `mvn test` with `-Dheadless=true`).
+
 ## Git (optional)
 
 If you want to commit and push to a remote repository:
@@ -58,4 +62,3 @@ git branch --show-current
 git remote add origin <your-repo-url>
 git push -u origin <your-branch>
 ```
-
